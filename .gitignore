@@ -1,0 +1,15 @@
+# Local release staging & binary installers (upload via GitHub Releases, never commit to git)
+release-staging/
+*.exe
+*.msi
+*.zip
+*.sig
+*.7z
+
+# Environment & secrets
+.env
+.env.*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
