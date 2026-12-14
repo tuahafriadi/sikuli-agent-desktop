@@ -1,6 +1,6 @@
 <div align="center">
   <img src="assets/sikuli-logo.png" alt="Sikuli Agent Desktop" width="144" height="144">
-  <h1>Sikuli Agent — Desktop</h1>
+  <h1>Sikuli Agent | Desktop</h1>
   <p><sub><strong>🇮🇩 Bahasa Indonesia</strong> · <a href="#status-rilis--coming-soon">Status Rilis</a> · <a href="#persyaratan-sistem">Persyaratan</a> · <a href="#fitur-utama">Fitur</a> · <a href="#keamanan--privasi">Keamanan</a> · <a href="#pertanyaan-umum-faq">FAQ</a></sub></p>
   <p>
     <a href="#status-rilis--coming-soon"><img src="https://img.shields.io/badge/release-Coming%20Soon-f59e0b?style=flat-square" alt="Release: Coming Soon"></a>
@@ -113,5 +113,5 @@ Get-FileHash .\Sikuli-Agent-Public-setup.exe -Algorithm SHA256
 
 ## Lisensi & Pengembang
 
-Hak Cipta © 2026 **Seroja Labs** — Ekosistem Mahasiswa Universitas Muhammadiyah Riau (UMRI).
+Hak Cipta © 2026 **Seroja Labs** | Ekosistem Mahasiswa Universitas Muhammadiyah Riau (UMRI).
 Aplikasi ini disediakan gratis untuk kebutuhan akademik pribadi mahasiswa. Modifikasi, dekompilasi, atau distribusi ulang secara komersial tanpa izin tertulis dari Seroja Labs tidak diperkenankan.
