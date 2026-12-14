@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="48" viewBox="0 0 212 48" role="img" aria-label="Download Portable Edition">
+  <rect x="0.5" y="0.5" width="211" height="47" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <g transform="translate(16, 13)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+    <polyline points="7 10 12 15 17 10"/>
+    <line x1="12" y1="15" x2="12" y2="3"/>
+  </g>
+  <text x="50" y="20" fill="#94a3b8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.4">NO INSTALL NEEDED</text>
+  <text x="50" y="36" fill="#f8fafc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700">Portable x64 (.exe)</text>
+</svg>
