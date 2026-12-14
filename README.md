@@ -1,18 +1,18 @@
 <div align="center">
   <img src="assets/sikuli-logo.png" alt="Sikuli Agent Desktop" width="144" height="144">
   <h1>Sikuli Agent — Desktop</h1>
-  <p><sub><strong>🇮🇩 Bahasa Indonesia</strong> · <a href="#unduh-rilis-terbaru">Unduh</a> · <a href="#spesifikasi--persyaratan-sistem">Spesifikasi</a> · <a href="#fitur-utama">Fitur</a> · <a href="#keamanan--privasi-uu-pdp">Keamanan</a> · <a href="#troubleshooting--faq">FAQ</a></sub></p>
+  <p><sub><strong>🇮🇩 Bahasa Indonesia</strong> · <a href="#status-rilis--coming-soon">Status Rilis</a> · <a href="#spesifikasi--persyaratan-sistem">Spesifikasi</a> · <a href="#fitur-utama">Fitur</a> · <a href="#keamanan--privasi-uu-pdp">Keamanan</a> · <a href="#troubleshooting--faq">FAQ</a></sub></p>
   <p>
-    <a href="https://github.com/tuahafriadi/sikuli-agent-desktop/releases/latest"><img src="https://img.shields.io/github/v/release/tuahafriadi/sikuli-agent-desktop?label=release&color=10b981&style=flat-square" alt="Latest release"></a>
-    <a href="https://github.com/tuahafriadi/sikuli-agent-desktop/releases"><img src="https://img.shields.io/github/downloads/tuahafriadi/sikuli-agent-desktop/total?label=downloads&color=0ea5e9&style=flat-square" alt="Total downloads"></a>
+    <a href="#status-rilis--coming-soon"><img src="https://img.shields.io/badge/release-Coming%20Soon-f59e0b?style=flat-square" alt="Release: Coming Soon"></a>
+    <img src="https://img.shields.io/badge/status-Preparing%20Stable%20Release-10b981?style=flat-square" alt="Status: Preparing Stable Release">
     <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078d4?style=flat-square&logo=windows11&logoColor=white" alt="Windows 10/11 x64">
     <img src="https://img.shields.io/badge/Engine-Tauri%202%20%2B%20Rust-f97316?style=flat-square&logo=rust&logoColor=white" alt="Tauri 2 + Rust">
     <a href="https://serojalabs.sbs/project/sikuli-agent-app/"><img src="https://img.shields.io/badge/website-serojalabs.sbs-0f172a?style=flat-square" alt="Website Seroja Labs"></a>
   </p>
   <p>
-    <a href="https://github.com/tuahafriadi/sikuli-agent-desktop/releases/latest/download/Sikuli-Agent-Public-v1.0.1-setup.exe"><img src="assets/download-windows.svg" alt="Download Installer for Windows x64" height="48"></a>
+    <a href="#status-rilis--coming-soon"><img src="assets/download-windows.svg" alt="Windows Installer Coming Soon" height="48"></a>
     &nbsp;
-    <a href="https://github.com/tuahafriadi/sikuli-agent-desktop/releases/latest/download/Sikuli-Agent-Public-v1.0.1-portable.exe"><img src="assets/download-portable.svg" alt="Download Portable for Windows x64" height="48"></a>
+    <a href="#status-rilis--coming-soon"><img src="assets/download-portable.svg" alt="Portable Edition Coming Soon" height="48"></a>
   </p>
   <p><strong>Asisten akademik desktop Windows ringan (Tauri 2 + Rust) untuk mahasiswa Universitas Muhammadiyah Riau (UMRI): Smart Presensi, Ruang Tugas, Skor UAS, dan Forum Samar langsung dari laptop Anda.</strong></p>
 </div>
@@ -23,22 +23,16 @@
 
 ---
 
-## Unduh Rilis Terbaru
+## Status Rilis — Coming Soon
 
-Pilih paket **Public Edition** pada halaman [GitHub Releases (`v1.0.1-beta`)](https://github.com/tuahafriadi/sikuli-agent-desktop/releases/tag/v1.0.1-beta):
+> **Coming Soon:** Sikuli Agent Desktop (Windows x64) saat ini sedang dalam tahap penyempurnaan akhir menuju rilis publik stabil. Paket **Public Edition** (Installer, Portable, `latest.json`, dan `SHA256SUMS.txt`) akan segera tersedia di halaman [GitHub Releases](https://github.com/tuahafriadi/sikuli-agent-desktop/releases).
 
-| Paket | Format | Ukuran | Cocok Untuk | Tautan |
-| :--- | :--- | :--- | :--- | :--- |
-| **Windows Installer** *(Disarankan)* | `.exe` (NSIS x64) | 22,17 MB | Pemakaian harian, install Per-User / Per-Machine, WebView2 otomatis, clean uninstall, & auto-update | [Unduh Installer](https://github.com/tuahafriadi/sikuli-agent-desktop/releases/latest/download/Sikuli-Agent-Public-v1.0.1-setup.exe) |
-| **Windows Portable** | `.exe` (Portable x64) | 30,54 MB | Jalankan langsung tanpa instalasi (folder pribadi / USB) | [Unduh Portable](https://github.com/tuahafriadi/sikuli-agent-desktop/releases/latest/download/Sikuli-Agent-Public-v1.0.1-portable.exe) |
-| **Checksum SHA-256** | `SHA256SUMS.txt` | < 1 KB | Verifikasi keaslian berkas sebelum dijalankan | [Lihat Checksum](https://github.com/tuahafriadi/sikuli-agent-desktop/releases/latest/download/SHA256SUMS.txt) |
-| **Updater Manifest** | `latest.json` | 1,1 KB | Endpoint resmi auto-updater Tauri (bertanda tangan `.sig`) | [Lihat Manifest](https://github.com/tuahafriadi/sikuli-agent-desktop/releases/latest/download/latest.json) |
-
-**SHA-256 Resmi (`v1.0.1-beta`):**
-```text
-43e01a3741158f4eed5adef60b932adc86e4705c317cf8f0e6833e1ceb1c661a  Sikuli-Agent-Public-v1.0.1-setup.exe
-89fae488b54dbdd78b0a50accadffb790b4a8cec3cffb6b07d311472853eb536  Sikuli-Agent-Public-v1.0.1-portable.exe
-```
+| Paket | Format | Status | Cocok Untuk |
+| :--- | :--- | :--- | :--- |
+| **Windows Installer** *(Disarankan)* | `.exe` (NSIS x64) | **Coming Soon** | Pemakaian harian, install Per-User / Per-Machine, WebView2 otomatis, clean uninstall, & auto-update |
+| **Windows Portable** | `.exe` (Portable x64) | **Coming Soon** | Jalankan langsung tanpa instalasi (folder pribadi / USB) |
+| **Checksum SHA-256** | `SHA256SUMS.txt` | **Coming Soon** | Verifikasi keaslian berkas sebelum dijalankan |
+| **Updater Manifest** | `latest.json` | **Coming Soon** | Endpoint resmi auto-updater Tauri (bertanda tangan `.sig`) |
 
 ---
 

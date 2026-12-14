@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="236" height="48" viewBox="0 0 236 48" role="img" aria-label="Download for Windows Setup">
-  <rect x="0.5" y="0.5" width="235" height="47" rx="10" fill="#0f172a" stroke="#10b981" stroke-opacity="0.55"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="248" height="48" viewBox="0 0 248 48" role="img" aria-label="Windows Installer Coming Soon">
+  <rect x="0.5" y="0.5" width="247" height="47" rx="10" fill="#0f172a" stroke="#f59e0b" stroke-opacity="0.65"/>
   <g transform="translate(17, 13)" fill="#10b981">
     <path d="M0 3.1L9.2 1.8v8.9H0V3.1zm10.3-1.5L22 0v10.7H10.3V1.6zM0 11.8h9.2v8.9L0 19.4v-7.6zm10.3 0H22v10.7l-11.7-1.6v-9.1z"/>
   </g>
-  <text x="52" y="20" fill="#94a3b8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.4">DOWNLOAD FOR WINDOWS</text>
-  <text x="52" y="36" fill="#f8fafc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700">Installer x64 · v1.0.1-beta</text>
+  <text x="52" y="20" fill="#fbbf24" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.5">WINDOWS x64 · COMING SOON</text>
+  <text x="52" y="36" fill="#f8fafc" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="700">Preparing Stable Release</text>
 </svg>
